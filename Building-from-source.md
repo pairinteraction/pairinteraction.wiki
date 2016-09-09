@@ -1,9 +1,24 @@
-# TODO
+# Build dependencies
 
-- Identify all dependencies.
-- Find out how to cross-build when the MinGW/CMake proxy scripts do not exist.
+## Ubuntu 16.04 Xenial
 
-# GNU/Linux
+### All builds
+
+The build system relies on CMake.  To build the Python GUI we need the PyQT5 toolkit.  The library Eigen3 is header only and thus cross platform.  Thus you have to install the following packages
+
+   cmake libeigen3-dev pyqt5-dev-tools
+
+### GNU/Linux Build
+
+For the backend we need the following packages
+
+    g++ gfortran libboost-filesystem-dev libboost-system-dev libgsl-dev libjsoncpp-dev libopenmpi-dev libsqlite3-dev openmpi-bin sqlite3
+
+The GUI builds with only `pyqt5-dev-tools` but to run it we additionally need
+
+    python3-numpy python3-pint python3-psutil python3-pyqt5.qtsvg python3-scipy
+
+# Build for GNU/Linux
 
 ## Instructions
 
@@ -45,13 +60,13 @@ Change to the directory where you cloned and make a separate build directory.  C
 
 On OpenSUSE, one of our development platforms, there exist proxy scripts for MinGW to call CMake with appropriate compilers.  However, these are platform dependent, so to build for 32-bit Windows use
 
-    $ mingw32-cmake -DCMAKE_Fortran_COMPILER=$(which i686-w64-mingw32-gfortran) ..
+    $ cmake -DCMAKE_TOOLCHAIN_FILE=../cmake/mingw32.cmake ..
 
 for 64-bit Windows use
 
-    $ mingw64-cmake -DCMAKE_Fortran_COMPILER=$(which x86_64-w64-mingw32-gfortran) ..
+    $ cmake -DCMAKE_TOOLCHAIN_FILE=../cmake/mingw64.cmake ..
 
-The Fortran compiler is needed to build the Wigner Symbols library which is provided as a submodule.  Next you can proceed to build pairinteraction for real and complex matrices.
+Next you can proceed to build pairinteraction for real and complex matrices.
 
     $ make -j 8
 
