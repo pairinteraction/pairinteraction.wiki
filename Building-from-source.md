@@ -6,7 +6,7 @@
 
 The build system relies on CMake.  To build the Python GUI we need the PyQT5 toolkit.  The library Eigen3 is header only and thus cross platform.  Thus you have to install the following packages
 
-   cmake libeigen3-dev pyqt5-dev-tools
+    cmake libeigen3-dev pyqt5-dev-tools
 
 ### GNU/Linux Build
 
