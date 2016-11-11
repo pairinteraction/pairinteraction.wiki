@@ -12,7 +12,7 @@ The build system relies on CMake.  To build the Python GUI we need the PyQT5 too
 
 For the backend we need the following packages
 
-    g++ libboost-filesystem-dev libboost-system-dev libgsl-dev libjsoncpp-dev libopenmpi-dev libsqlite3-dev openmpi-bin sqlite3
+    g++ libboost-dev libboost-filesystem-dev libboost-system-dev libgsl-dev libopenmpi-dev libsqlite3-dev openmpi-bin sqlite3
 
 The GUI builds with only `pyqt5-dev-tools` but to run it we additionally need
 
@@ -83,14 +83,12 @@ Miniconda3 being more slimmed down needs more packages to be installed.  We need
 
 ## A Note on Dependencies
 
-Not all packages required by pairinteraction are part of the standard MinGW suite.  Most GNU/Linux distributions ship precompiled GSL, Boost, and SQLite3.  Furthermore we need [Eigen3](http://eigen.tuxfamily.org/) and [JsonCpp](https://github.com/open-source-parsers/jsoncpp), both of which you have to download the latest release version and compile from source.
+Not all packages required by pairinteraction are part of the standard MinGW suite.  Most GNU/Linux distributions ship precompiled GSL, Boost, and SQLite3.  Furthermore we need [Eigen3](http://eigen.tuxfamily.org/) for which you have to download the latest release version and compile from source.
 
 For Eigen3, we have to comment out two lines in the file `cmake/EigenDetermineOSVersion.cmake`.  Otherwise CMake refuses to generate Makefiles.
 
     list(GET ver_list 0 _major)
     list(GET ver_list 1 _minor)
-
-For JsonCpp we have to disable the testsuite, by setting the option `JSONCPP_WITH_TESTS` to `OFF`.  It needs extra libraries we don't want to install and in addition to that, I believe that the tests pass anyway.
 
 ## Known Bugs
 
