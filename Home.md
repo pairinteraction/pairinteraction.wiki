@@ -4,7 +4,7 @@ Welcome to the pairinteraction wiki.  Here you can find technical documentation 
 
 # Building from Source
 
-You can find detailed instructions for the following two GNU/Linux targets:
+Building can be customized using the [[build options|Build-options]].  You can find detailed instructions for the following two GNU/Linux targets:
 
 - [[Ubuntu 16.04 Xenial|Ubuntu-16.04]]
 - [[openSUSE 13.2|openSUSE-13.2]]
