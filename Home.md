@@ -12,3 +12,9 @@ Building can be customized using the [[build options|Build-options]].  You can f
 We also offer instructions on how to cross compile for Windows from a GNU/Linux platform:
 
 - [[Compile for Win64 on openSUSE 13.2|Cross-compilation-for-Win64-on-openSUSE-13.2]]
+
+# Code documentation
+
+Parts of the code are annotated with Doxygen comments.  Instructions on how to generate the Doxygen documentation is listed here:
+
+- [[Generating code documentation|Generating-code-documentation]]
