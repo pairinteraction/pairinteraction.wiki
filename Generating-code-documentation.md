@@ -1,4 +1,4 @@
-To generate the code documentation Doxygen is needed.  On Ubuntu or Debian it can be obtained using
+To generate the code documentation Doxygen is needed (in addition to all other build dependencies).  On Ubuntu or Debian it can be obtained using
 
     sudo apt-get install doxygen graphviz
 
