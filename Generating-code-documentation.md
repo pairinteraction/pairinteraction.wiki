@@ -1,6 +1,6 @@
 To generate the code documentation Doxygen is needed.  On Ubuntu or Debian it can be obtained using
 
-    sudo apt-get install doxygen
+    sudo apt-get install doxygen graphviz
 
 Then checkout the latest version of pairinteraction using `git`
 
