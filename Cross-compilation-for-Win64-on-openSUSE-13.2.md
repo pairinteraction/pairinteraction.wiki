@@ -10,11 +10,7 @@ For the backend we need to install MinGW.  Add the following repo
 
 Then install the following packages
 
-    patterns-openSUSE-devel_C_C++ mingw64-cross-gcc-c++ mingw64-boost-devel mingw64-libboost_filesystem mingw64-libboost_system mingw64-libgsl-devel sqlite3 mingw64-sqlite-devel
-
-During configuration CMake will download MSMPI from the Microsoft website.  To successfully download and unpack it install
-
-    curl p7zip
+    patterns-openSUSE-devel_C_C++ mingw64-cross-gcc-c++ mingw64-boost-devel mingw64-libboost_* mingw64-libgsl-devel mingw64-libgsl0 sqlite3 mingw64-sqlite-devel mingw64-libsqlite3-0 mingw64-libgomp1
 
 Eigen3 is a header-only library and does need to be built for usage with MinGW.  However, the MinGW toolchain will only search its own directories for dependencies (which makes sense).  To have Eigen3 available there, we just symlink it
 
