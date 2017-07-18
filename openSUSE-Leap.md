@@ -6,7 +6,7 @@ The build system relies on CMake.  To build the Python GUI we need the PyQT5 too
 
 For the backend we need the following packages
 
-    patterns-openSUSE-devel_C_C++ openmpi openmpi-devel sqlite3 sqlite3-devel boost-devel libboost_filesystem1_54_0 libboost_system1_54_0 gsl-devel
+    patterns-openSUSE-devel_C_C++ sqlite3 sqlite3-devel boost-devel gsl-devel
 
 The GUI builds with only `pyqt5-dev-tools` but to run it we additionally need
 
